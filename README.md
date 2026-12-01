@@ -11,6 +11,7 @@ Small plug-ins for Photoshop, Illustrator, After Effects and music production, m
 | [DitherFactory](https://lacimatools.com/ditherfactory) | 27 dithering algorithms as one After Effects effect |
 | [VectorBridge](https://lacimatools.com/vectorbridge) | Illustrator paths to editable After Effects shape layers, and back |
 | [CS-01](https://lacimatools.com/dsp/cs-01) | Synth plug-in (VST3, AU, standalone) modelled on the Yamaha CS01 and CS01 II |
+| [DPS-R7](https://lacimatools.com/dsp/dps-r7) | Reverb plug-in (VST3, AU, standalone): a 1991 digital reverb unit with all 100 factory presets and every parameter on one screen |
 
 ## Guides
 
